@@ -2,33 +2,36 @@
 title: "Kokosowy Dal"
 tags:
   - obiad
-servings: 6
+servings: 3
 source: "https://www.jadlonomia.com/przepisy/kokosowy-dal-z-czerwonej-soczewicy/"
 sourceName: "jadłonomia"
-calories: 585
-protein: 27
+calories: 690
+protein: 48
 carbs: 69
-fat: 22
+fat: 21
 ---
 
 ### Lista składników
 
 
-- 3 szklanki czerwonej soczewicy / 600 g
+- 300 g czerwonej soczewicy
 - 1 puszka pomidorów
-- 1 puszka mleczka kokosowego
+- 200 ml mleczka kokosowego
+- 300 g piersi z kurczaka, pokrojonej w kostkę
 - 3 łyżeczki mielonego kuminu
 - 2 łyżeczki ziaren musztardowca
 - 2 łyżeczki mielonych ziaren kolendry
 - 1 łyżeczka kurkumy
 - ½ łyżeczki chili
 - olej do smażenia
-- 2 cebule
-- 5 ½ szklanki wody
+- 1 cebula
+- około 3 szklanki wody
 
 
 
 ### Przygotowanie
 
-1. Na dnie dużego garnka rozgrzać olej, cebulę pokroić w kostkę i dodać na olej razem ze wszystkimi przyprawami i pomidorami. Wszystko dokładnie wymieszać, dodać soczewicę i ponownie wymieszać. Wlać wodę i gotować na niedużym ogniu przez około 15 – 25 minut, czyli do czasu, aż soczewica wchłonie większość wody.
-2. Spróbować soczewicy i doprawić do smaku solą. Dodać mleko kokosowe, zamieszać i gotować jeszcze 5 – 10 minut, jeśli w międzyczasie soczewica zacznie wypijać za dużo płynu dolać więcej wody. Podawać z ryżem, komosą lub plackami naan, najlepiej smakuje drugiego i trzeciego dnia.
+1. Na dnie garnka rozgrzać trochę oleju. Pokroić cebulę w kostkę i podsmażyć z przyprawami przez kilka minut.
+2. Dodać pokrojonego kurczaka i smażyć, mieszając, aż mięso z zewnątrz się zetnie. Dodać pomidory, soczewicę i około 3 szklanki wody.
+3. Gotować na małym ogniu przez 15–25 minut, aż soczewica zmięknie. W razie potrzeby dolać wody.
+4. Dodać mleczko kokosowe, doprawić solą i gotować jeszcze 5–10 minut, aż kurczak będzie całkowicie ugotowany. Podawać z ryżem, komosą lub naan.

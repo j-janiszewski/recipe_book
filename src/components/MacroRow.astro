@@ -16,7 +16,7 @@ if (!hasMacro && !servings) return null;
   {servings && (
     <div class="macro__item">
       <span class="macro__value">{servings}</span>
-      <span class="macro__label">porcje</span>
+      <span class="macro__label">servings</span>
     </div>
   )}
   {calories && (
@@ -28,26 +28,26 @@ if (!hasMacro && !servings) return null;
   {protein && (
     <div class="macro__item">
       <span class="macro__value">{protein} g</span>
-      <span class="macro__label">białko</span>
+      <span class="macro__label">protein</span>
     </div>
   )}
   {carbs && (
     <div class="macro__item">
       <span class="macro__value">{carbs} g</span>
-      <span class="macro__label">węglowodany</span>
+      <span class="macro__label">carbs</span>
     </div>
   )}
   {fat && (
     <div class="macro__item">
       <span class="macro__value">{fat} g</span>
-      <span class="macro__label">tłuszcz</span>
+      <span class="macro__label">fat</span>
     </div>
   )}
 </div>
 
 {hasMacro && (
   <p class="macro__disclaimer">
-    Wartości odżywcze są szacunkowe i podane <strong>na porcję</strong> — traktuj je jako orientacyjne, nie laboratoryjny pomiar.
+    Nutrition values are estimates per serving.
   </p>
 )}
 

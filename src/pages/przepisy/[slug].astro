@@ -18,9 +18,9 @@ const { title, tags, servings, source, sourceName, calories, protein, carbs, fat
 const cat = tags[0] ? categoryFor(tags[0]) : null;
 ---
 
-<Base title={`${title} — Spiżarnia`}>
+<Base title={`${title} — Recipe book`}>
   <article class="recipe wrap">
-    <a class="back" href={import.meta.env.BASE_URL}>← wszystkie przepisy</a>
+    <a class="back" href={import.meta.env.BASE_URL}>← all recipes</a>
 
     {cat && (
       <span class="recipe__tag" style={`--tag-color:${cat.color}; --tag-bg:${cat.bg}`}>
@@ -38,8 +38,8 @@ const cat = tags[0] ? categoryFor(tags[0]) : null;
 
     {source && (
       <p class="recipe__source">
-        Przepis pochodzi {sourceName ? `z ${sourceName}` : 'z zewnętrznego źródła'} —{' '}
-        <a href={source} target="_blank" rel="noopener noreferrer">otwórz źródło</a>
+        Source: {sourceName ?? 'external recipe'} —{' '}
+        <a href={source} target="_blank" rel="noopener noreferrer">view source</a>
       </p>
     )}
   </article>

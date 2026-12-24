@@ -10,7 +10,7 @@ const { tags } = Astro.props;
 
 <div class="filter" id="tag-filter">
   <button type="button" class="chip chip--all" data-tag="" aria-pressed="true">
-    Wszystkie
+    All
   </button>
   {tags.map((tag) => {
     const cat = categoryFor(tag);

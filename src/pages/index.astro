@@ -14,13 +14,12 @@ const usedTags = [...new Set(recipes.flatMap((r) => r.tags))];
 const orderedTags = Object.keys(CATEGORIES).filter((t) => usedTags.includes(t));
 ---
 
-<Base title="Spiżarnia — domowa książka kucharska">
+<Base title="Recipes — Recipe book">
   <section class="intro wrap">
-    <p class="intro__eyebrow">{recipes.length} przepisów w spiżarni</p>
-    <h1 class="intro__title">Co dziś gotujemy?</h1>
+    <p class="intro__eyebrow">{recipes.length} recipes</p>
+    <h1 class="intro__title">Recipes</h1>
     <p class="intro__desc">
-      Zbiór rodzinnych przepisów trzymanych jako zwykłe pliki tekstowe —
-      bez bazy danych, bez logowania. Wybierz kategorię albo przewiń wszystko.
+      A personal collection gathered from different sources, kept for everyday cooking. Recipes are in Polish.
     </p>
     <TagFilter tags={orderedTags} />
   </section>
@@ -38,30 +37,29 @@ const orderedTags = Object.keys(CATEGORIES).filter((t) => usedTags.includes(t));
       ))}
     </div>
     <p id="empty-state" class="empty" style="display:none">
-      Brak przepisów w tej kategorii — jeszcze.
+      No recipes in this category yet.
     </p>
   </section>
 </Base>
 
 <style>
   .intro {
-    padding-block: 44px 32px;
+    padding-block: 56px 30px;
     display: flex;
     flex-direction: column;
     gap: 14px;
-    max-width: 640px;
+    max-width: 680px;
   }
   .intro__eyebrow {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--turmeric-dark);
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
     margin: 0;
   }
   .intro__title {
-    font-size: clamp(2rem, 4vw, 2.75rem);
-    font-style: italic;
+    font-size: clamp(2.35rem, 5vw, 3.2rem);
+    letter-spacing: -0.035em;
   }
   .intro__desc {
     margin: 0 0 6px;
@@ -72,8 +70,8 @@ const orderedTags = Object.keys(CATEGORIES).filter((t) => usedTags.includes(t));
   }
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
   }
   .empty {
     font-family: var(--font-mono);
